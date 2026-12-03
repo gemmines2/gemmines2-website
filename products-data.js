@@ -49,7 +49,34 @@ const PRODUCTS = [
     ],
     "image": "images/gm-tour-1169g.jpg",
     "video": "images/gm-tour-1169v.mp4"
-  },  {
+  },
+       {
+    "id": "gm-amy-1177g",
+    "name": "Natural Unheated Amethyst Gemstone Lot – 100.48 Carats",
+    "shortName": "Amethyst",
+    "type": "cut",
+    "treatment": "unheated",
+    "origin": "Sri Lanka",
+    "color": "Purple",
+    "shape": "Mixed Cuts",
+    "weight": 100.48,
+    "dimensions": "",
+    "clarity": "Loupe Clean",
+    "certificate": "Available on Request",
+    "price": 300,
+    "pricePerCarat": 3,
+    "status": "active",
+    "rare": false,
+    "description": "Discover the natural beauty of this attractive lot of genuine, unheated amethyst gemstones, with a total weight of 100.48 carats.",
+    "gemType": "Amethyst",
+    "images": [
+      "images/gm-amy-1177g.jpg"
+    ],
+    "image": "images/gm-amy-1177g.jpg",
+    "video": "images/gm-amy-1177.mp4"
+  },
+     
+     {
     "id": "gm-grn-1173g",
     "name": "Natural Rose Garnet 2.60 Ct Oval Cut – Sri Lankan Origin",
     "shortName": "Garnet",
