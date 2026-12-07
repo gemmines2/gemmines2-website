@@ -51,6 +51,31 @@ const PRODUCTS = [
     "video": "images/gm-tour-1169v.mp4"
   },
        {
+    "id": "gm-grn-1175g",
+    "name": "Natural Blood Red Garnet 11.15 Carats – Loupe Clean",
+    "shortName": "Garnet",
+    "type": "cut",
+    "treatment": "unheated",
+    "origin": "Sri Lanka",
+    "color": "Red",
+    "shape": "Emerald Cut",
+    "weight": 0,
+    "dimensions": "",
+    "clarity": "",
+    "certificate": "Available on Request",
+    "price": 60,
+    "pricePerCarat": 0,
+    "status": "active",
+    "rare": false,
+    "description": "Natural Garnet weighing 11.15 carats, featuring a rich, deep blood-red colour and attractive brilliance. Described as loupe clean, this gemstone is suitable for fine jewellery,",
+    "gemType": "Garnet",
+    "images": [
+      "images/gm-grn-1175g.jpg"
+    ],
+    "image": "images/gm-grn-1175g.jpg",
+    "video": "images/gm-grn-1175v.mp4"
+  },
+       {
     "id": "gm-amy-1177g",
     "name": "Natural Unheated Amethyst Gemstone Lot – 100.48 Carats",
     "shortName": "Amethyst",
