@@ -101,6 +101,7 @@ const PRODUCTS = [
     "video": "images/gm-amy-1177.mp4"
   },
      
+     
      {
     "id": "gm-grn-1173g",
     "name": "Natural Rose Garnet 2.60 Ct Oval Cut – Sri Lankan Origin",
@@ -317,7 +318,7 @@ const PRODUCTS = [
     "origin": "Sri Lanka",
     "color": "Bi-Color",
     "shape": "Rough",
-    "weight": 0,
+    "weight": 0.7,
     "dimensions": "",
     "clarity": "High Clarity",
     "certificate": "Available on Request",
