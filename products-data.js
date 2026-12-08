@@ -888,7 +888,7 @@ const PRODUCTS = [
     "status": "active",
     "rare": false,
     "description": "Natural Unheated Sri Lankan Spinel gemstone lot with a total weight of approximately 6 carats. This attractive mixed-colour collection features faceted Spinel gemstones in a variety of natural colour appearances, including pink, purple, blue-green/teal and darker tones.",
-    "gemType": "Spinal",
+    "gemType": "Spinel",
     "images": [
       "images/gm-spnl-1096.jpg"
     ],
