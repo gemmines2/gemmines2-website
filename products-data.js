@@ -2708,7 +2708,7 @@ const PRODUCTS = [
     "name": "Natural Unheated Purple Sapphire 1.70 Carat| Excellent Lustre | Sri Lanka Origin",
     "shortName": "Purple Sapphire",
     "type": "cut",
-    "treatment": "unheadted",
+    "treatment": "unheated",
     "origin": "Sri Lanka",
     "color": "Purple",
     "shape": "Emerald Cut",
