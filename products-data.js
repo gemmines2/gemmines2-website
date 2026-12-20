@@ -26,6 +26,31 @@ const PRODUCTS = [
     "video": "images/gm-tour-1123v.mp4"
   },
        {
+    "id": "gm-tpz-1182g",
+    "name": "Natural Unheated Blue Topaz 14.00 Carat Heart Shape",
+    "shortName": "Topaz",
+    "type": "cut",
+    "treatment": "unheated",
+    "origin": "unknown",
+    "color": "Blue",
+    "shape": "Heart Shape",
+    "weight": 14,
+    "dimensions": "",
+    "clarity": "Loupe Clean",
+    "certificate": "Available on Request",
+    "price": 60,
+    "pricePerCarat": 4,
+    "status": "active",
+    "rare": false,
+    "description": "Natural Unheated Blue Topaz weighing 14.00 carats, featuring an attractive heart-shaped cut, excellent clarity and loupe-clean appearance. Ideal for fine jewellery,",
+    "gemType": "Topaz",
+    "images": [
+      "images/gm-1182g.jpg"
+    ],
+    "image": "images/gm-1182g.jpg",
+    "video": "images/gm-tpz-1182.mp4"
+  },
+       {
     "id": "gm-tour-1169g",
     "name": "Natural Unheated Sri Lankan Tourmaline 8.75 Carats",
     "shortName": "Tourmaline",
