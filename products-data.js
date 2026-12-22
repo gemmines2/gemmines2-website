@@ -179,6 +179,32 @@ const PRODUCTS = [
     "video": "images/gm-sap-1172v-(2).mp4"
   }, 
   {
+    "id": "gm-1183",
+    "name": "Natural Unheated Pakistani Aquamarine Gemstone Collection",
+    "shortName": "Aquamarine",
+    "type": "cut",
+    "treatment": "unheated",
+    "origin": "Pakistan",
+    "color": "",
+    "shape": "Cabochon",
+    "weight": 35,
+    "dimensions": "",
+    "clarity": "Translucent",
+    "certificate": "Available on Request",
+    "price": 50,
+    "pricePerCarat": 1,
+    "status": "active",
+    "rare": false,
+    "description": "Natural unheated Pakistani-origin Aquamarine gemstone collection featuring a delicate pale aqua-green colour and translucent appearance.",
+    "gemType": "Aquamarine",
+    "images": [
+      "images/gm-aqua-1183.jpg"
+    ],
+    "image": "images/gm-aqua-1183.jpg",
+    "video": ""
+  },
+     
+  {
     "id": "gm-sap-1172g",
     "name": "Natural Unheated Sri Lankan Purple Sapphire 1.30 Carats",
     "shortName": "Sapphire",
