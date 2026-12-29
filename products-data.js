@@ -24,7 +24,30 @@ const PRODUCTS = [
     ],
     "image": "images/gm-tour-1123h.jpg",
     "video": "images/gm-tour-1123v.mp4"
+  },  {
+    "id": "gm-beads-1184",
+    "name": "Discover the timeless beauty of natural gemstones with our elegant collection Bead",
+    "shortName": "beads",
+    "type": "cut",
+    "treatment": "unheated",
+    "origin": "Sri Lanka",
+    "color": "Multi-Color",
+    "shape": "",
+    "weight": 0.01,
+    "dimensions": "",
+    "clarity": "High Clarity",
+    "certificate": "Available on Request",
+    "price": 40,
+    "pricePerCarat": 4000,
+    "status": "active",
+    "rare": false,
+    "description": "Discover the timeless beauty of natural gemstones with our elegant collection of Natural Stone Bead",
+    "gemType": "Mixed",
+    "images": [],
+    "image": "",
+    "video": "images/gm-beads-1184.mp4"
   },
+     
        {
     "id": "gm-tpz-1182g",
     "name": "Natural Unheated Blue Topaz 14.00 Carat Heart Shape",
