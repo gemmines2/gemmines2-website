@@ -24,7 +24,33 @@ const PRODUCTS = [
     ],
     "image": "images/gm-tour-1123h.jpg",
     "video": "images/gm-tour-1123v.mp4"
-  },  {
+  },  
+       {
+    "id": "gm-sap-1185g",
+    "name": "Natural Unheated White Sapphire Loose Gemstone – Sri Lankan Origin",
+    "shortName": "Sapphire",
+    "type": "rough",
+    "treatment": "unheated",
+    "origin": "Sri Lanka",
+    "color": "",
+    "shape": "",
+    "weight": 2.2,
+    "dimensions": "",
+    "clarity": "Transparent",
+    "certificate": "Available on Request",
+    "price": 80,
+    "pricePerCarat": 36,
+    "status": "active",
+    "rare": false,
+    "description": "Discover the timeless beauty of this natural, unheated Sri Lankan White Sapphire. Custom gemstone cutting for rings, pendants and other jewellery designs",
+    "gemType": "Sapphire",
+    "images": [
+      "images/gm-sap-1185g.jpg"
+    ],
+    "image": "images/gm-sap-1185g.jpg",
+    "video": "images/gm-sap-1185v.mp4"
+  },
+     {
     "id": "gm-beads-1184",
     "name": "Discover the timeless beauty of natural gemstones with our elegant collection Bead",
     "shortName": "beads",
